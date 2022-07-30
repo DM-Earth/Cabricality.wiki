@@ -15,21 +15,21 @@ Yet nothing here :(
 
 <h2 align="center">Chapters Overview</h2>
 
-<h3 align="center"><code>Chapter 1</code> High Aspirations</h3>
+<h3 align="center"><code>Chapter 1</code> - High Aspirations</h3>
 <img src="https://user-images.githubusercontent.com/68179735/181914629-8ac5dacb-a94b-48f1-ab72-b4852bfc4e0f.jpeg" alt="Chapter 1">
 
-<h3 align="center"><code>Chapter 2</code> Alluring Experience</h3>
+<h3 align="center"><code>Chapter 2</code> - Alluring Experience</h3>
 <img src="https://user-images.githubusercontent.com/68179735/181915076-1cce2db4-113a-416d-badc-2d4e13bf7467.jpeg" alt="Chapter 2">
 
-<h3 align="center"><code>Chapter 3</code> The Catharsis</h3>
+<h3 align="center"><code>Chapter 3</code> - The Catharsis</h3>
 
-<h3 align="center"><code>Chapter 4</code> Into the Box</h3>
+<h3 align="center"><code>Chapter 4</code> - Into the Box</h3>
 
-<h3 align="center"><code>Alternative Path</code> Chaotic Alchemy</h3>
+<h3 align="center"><code>Alternative Path</code> - Chaotic Alchemy</h3>
 
-<h3 align="center"><code>Finale</code> Divide by Digital</h3>
+<h3 align="center"><code>Finale</code> - Divide by Digital</h3>
 
-<h2 align="center">Our True Motivatives</h2>
+<h2 align="center">Our True MotivatMotivationsions</h2>
 <p align="center">
 Yet nothing here :(
 </p>
