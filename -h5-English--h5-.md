@@ -1,0 +1,1 @@
+<h4 align="center">Welcome to the Cabricality wiki!</h4>
