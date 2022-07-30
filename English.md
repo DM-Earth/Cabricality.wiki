@@ -29,7 +29,7 @@ Yet nothing here :(
 
 <h3 align="center"><code>Finale</code> - Divide by Digital</h3>
 
-<h2 align="center">Our True MotivatMotivationsions</h2>
+<h2 align="center">Our True Motivations</h2>
 <p align="center">
 Yet nothing here :(
 </p>
