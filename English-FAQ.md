@@ -9,10 +9,6 @@ Can't launch the modpack:
 
 Some items from KubeJS have missing textures: KubeJS issue, can't be fixed at our side.
 
-Crash when completing a quest: Known issue, disable FTB quests and quests additions to avoid crash.
-
 # About gameplay
 
 Can't get Fluix quartz: Fluix blocks can be naturally generated in meteorites.
-
-Can't get molten iron from nuggets: Mixing iron nuggets with heat.
