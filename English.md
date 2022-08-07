@@ -2,7 +2,7 @@
 <h1 align="center">Welcome to the Cabricality wiki!</h1>
 <p align="center">
 We're always welcoming here.<br>
-Also, we're here ready to help you with any possible problems and, with pleasure, tell you the true motivations of ours.<br>
+Also, we're here ready to help you with any possible problems and, with pleasure, tell you the true motivations of ours.<br><br>
 But more, we want to think and gain together with all of you.<br>
  <br>
 If you have anything that wanted to do for Cabricality and this Wiki, just go for it.
