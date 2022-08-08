@@ -14,4 +14,4 @@ Some items from KubeJS have missing textures:
 # About gameplay
 
 Can't get Fluix quartz:
-- Fluix blocks can be naturally generated in meteorites.
+- Fluix blocks and other AE2 materials can be naturally generated in meteorites.
