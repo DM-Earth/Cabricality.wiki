@@ -1,6 +1,8 @@
 # About modpack itself
 
-Use the modpack: Download the latest version from [releases](https://github.com/JieningYu/Cabricality/releases), and install the pack like [this](https://docs.modrinth.com/docs/modpacks/playing_modpacks/).
+Use the modpack:
+- [Download the latest version from Releases `with suffix en_us`](https://github.com/JieningYu/Cabricality/releases)
+- [Install the pack like this](https://docs.modrinth.com/docs/modpacks/playing_modpacks/).
 
 Can't launch the modpack: 
 - Update KubeJS and Rhino to the latest versions. (Rhino from Modrinth is outdated so update from Curseforge)
@@ -11,4 +13,5 @@ Some items from KubeJS have missing textures: KubeJS issue, can't be fixed at ou
 
 # About gameplay
 
-Can't get Fluix quartz: Fluix blocks can be naturally generated in meteorites.
+Can't get Fluix quartz:
+- Fluix blocks can be naturally generated in meteorites.
