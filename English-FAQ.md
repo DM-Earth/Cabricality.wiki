@@ -1,7 +1,7 @@
 # About modpack itself
 
 Use the modpack:
-1. [Download the latest version from Releases `with suffix en_us;`](https://github.com/JieningYu/Cabricality/releases)
+1. [Download the latest version from Releases `with suffix en_us`;](https://github.com/JieningYu/Cabricality/releases)
 2. [Install the pack like this.](https://docs.modrinth.com/docs/modpacks/playing_modpacks/)
 
 Can't launch the modpack: 
