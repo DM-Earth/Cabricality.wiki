@@ -1,2 +1,2 @@
 - [English (US)](https://github.com/DM-Earth/Cabricality/blob/packwiz/1.18.2/quilt/dev/docs/index/en_us.md)
-- [简体中文（中国）](https://github.com/DM-Earth/Cabricality/blob/packwiz/1.18.2/quilt/dev/docs/index/zh_cn.md)
+- [简体中文](https://github.com/DM-Earth/Cabricality/blob/packwiz/1.18.2/quilt/dev/docs/index/zh_cn.md)
